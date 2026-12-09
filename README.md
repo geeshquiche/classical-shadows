@@ -22,6 +22,7 @@ empirical coverage rather than assumed.
 
 | Document / folder | What it is |
 |---|---|
+| **[`docs/MRes_report.pdf`](docs/MRes_report.pdf)** | The MRes report itself: methods, results and discussion. Section numbers in the tables below refer to it. |
 | **[`docs/seeding_and_reproducibility.pdf`](docs/seeding_and_reproducibility.pdf)** | Companion document: how randomness is assigned across experiments, the audits applied to the pipeline, the experimental-design rationale, and the implementation details of the final estimator. The report's Section 3 and its evaluation protocol summarise this document; read it first. (`.tex` source alongside.) |
 | `studies/` | The final-method studies reported in the MRes report: 21 scripts, most with the summary CSV of their results next to them (the principal ones are tabulated below). |
 | `estimator_comparison/` | Earlier studies whose results the report still uses: the 8-Hamiltonian sweep (conditional arm), the conditional-route capacity sweep, the nested-vs-independent seeding demonstration, the element-grid and lengthscale-map figures, and the fitted-vs-analytic noise check. |
